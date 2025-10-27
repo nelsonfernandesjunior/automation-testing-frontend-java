@@ -1,0 +1,11 @@
+-------------------------------------------------------------------------------
+Test set: runners.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 2.227 s <<< FAILURE! -- in runners.TestRunner
+Busca de produto no site.Busca de produto existente -- Time elapsed: 0.276 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "String.startsWith(String)" because "relativePath" is null
+	at functions.WebDriverFactory.getAbsolutePath(WebDriverFactory.java:92)
+	at functions.WebDriverFactory.setupChromeDriver(WebDriverFactory.java:87)
+	at functions.WebDriverFactory.createDriver(WebDriverFactory.java:59)
+	at hooks.Hooks.setUp(Hooks.java:21)
+

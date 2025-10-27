@@ -1,0 +1,9 @@
+pages\BasePage.class
+pages\BuscaProdutoPage.class
+steps\BuscaProdutoSteps.class
+functions\BuscaProdutoFunctions.class
+pages\HomePage.class
+runners\TestRunner.class
+functions\WebDriverFactory.class
+hooks\Hooks.class
+utils\DriverManager.class
